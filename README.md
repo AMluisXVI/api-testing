@@ -1,16 +1,17 @@
-# API Testing — Urban Grocers
+<div align="center">
 
-[![API Testing](https://img.shields.io/badge/API-Postman%20%7C%20REST-2E5FA3?style=flat-square)](./)
-[![Status](https://img.shields.io/badge/Status-Complete-green?style=flat-square)](./)
-[![Test Cases](https://img.shields.io/badge/Test%20Cases-43-blue?style=flat-square)](./)
-[![Pass Rate](https://img.shields.io/badge/Pass%20Rate-42%25-orange?style=flat-square)](./)
-[![Bugs](https://img.shields.io/badge/Bugs%20Found-25-red?style=flat-square)](./)
+<img src=".github/readme/header.svg" width="100%" alt="API Testing — Urban Grocers"/>
+
+[![API Testing](https://img.shields.io/badge/API-Postman%20%7C%20REST-2E5FA3?style=flat-square&labelColor=000000)](./) [![Status](https://img.shields.io/badge/Status-Complete-3fb950?style=flat-square&labelColor=000000)](./) [![Test Cases](https://img.shields.io/badge/Test%20Cases-43-58a6ff?style=flat-square&labelColor=000000)](./) [![Pass Rate](https://img.shields.io/badge/Pass%20Rate-42%25-ffb86c?style=flat-square&labelColor=000000)](./) [![Bugs](https://img.shields.io/badge/Bugs%20Found-25-ff5f56?style=flat-square&labelColor=000000)](./)
+
+</div>
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
-## 📌 At a glance · En resumen
+<a id="-at-a-glance--en-resumen"></a>
+<img src=".github/readme/s01.svg" width="100%" alt="At a glance · En resumen"/>
 
-| | |
+| Field · Campo | Detail · Detalle |
 |---|---|
 | **Type · Tipo** | Manual API testing · Pruebas manuales de API |
 | **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 4 |
@@ -19,9 +20,9 @@
 | **Result · Resultado** | 25 bugs reported in Jira, 42% pass rate · 25 bugs reportados en Jira, 42% de aprobación |
 | **Skills · Habilidades** | Positive and negative testing, status code and body validation, bug reporting · Pruebas positivas y negativas, validación de códigos y respuestas, reporte de bugs |
 
----
+<a id="-english"></a>
+<img src=".github/readme/s02.svg" width="100%" alt="English"/>
 
-## 🇺🇸 English
 
 ### The Problem
 
@@ -102,9 +103,9 @@ Each session focused on one endpoint, running positive + negative cases. No depe
 
 All 25 bugs documented in `evidence/bug-reports/Urban_Grocers_API_bugs_jira.doc` with request/response details.
 
----
+<a id="-español"></a>
+<img src=".github/readme/s03.svg" width="100%" alt="Español"/>
 
-## 🇪🇸 Español
 
 ### El Problema
 
@@ -185,9 +186,24 @@ Cada sesión se centró en un endpoint, ejecutando casos positivos y negativos. 
 
 Los 25 bugs documentados en `evidence/bug-reports/Urban_Grocers_API_bugs_jira.doc` con detalles de request/response.
 
-## 📂 Deliverables · Entregables
+<a id="-deliverables--entregables"></a>
+<img src=".github/readme/s04.svg" width="100%" alt="Deliverables · Entregables"/>
+
 
 | File · Archivo | What it contains · Qué contiene |
 |---|---|
 | [`test-cases/Luis_Manco_Sprint4_API_Testing_v3.xlsx`](test-cases/Luis_Manco_Sprint4_API_Testing_v3.xlsx) | 43 test cases with request, expected and actual result · 43 casos con petición, resultado esperado y obtenido |
 | [`evidence/bug-reports/Urban_Grocers_API_bugs_jira.doc`](evidence/bug-reports/Urban_Grocers_API_bugs_jira.doc) | 25 bug reports exported from Jira · 25 reportes de bugs exportados de Jira |
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/AMluisXVI"><img src="https://img.shields.io/badge/MORE_PROJECTS-000000?style=flat-square&logo=github&logoColor=e6edf3"/></a>
+<a href="https://amluisxvi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=ffb86c"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+
+<br><br>
+<img src=".github/readme/footer.svg" width="100%"/>
+
+</div>
