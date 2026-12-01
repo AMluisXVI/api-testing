@@ -8,6 +8,17 @@
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
+## 📌 At a glance · En resumen
+
+| | |
+|---|---|
+| **Type · Tipo** | Manual API testing · Pruebas manuales de API |
+| **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 4 |
+| **Tools · Herramientas** | Postman, Jira, Excel |
+| **Scope · Alcance** | 3 REST endpoints, 43 test cases · 3 endpoints REST, 43 casos de prueba |
+| **Result · Resultado** | 25 bugs reported in Jira, 42% pass rate · 25 bugs reportados en Jira, 42% de aprobación |
+| **Skills · Habilidades** | Positive and negative testing, status code and body validation, bug reporting · Pruebas positivas y negativas, validación de códigos y respuestas, reporte de bugs |
+
 ---
 
 ## 🇺🇸 English
@@ -136,7 +147,7 @@ Probé **3 endpoints REST** de la API de Urban Grocers con **pruebas de API manu
 
 | Herramienta | Por Qué, No Solo Qué |
 |---|---|
-| **Postman** | La mejor herramienta para pruebas manuales de API REST — construís requests, inspeccionás responses, organizás colecciones. Sin código para el ciclo inicial. |
+| **Postman** | La mejor herramienta para pruebas manuales de API REST — permite construir peticiones, revisar respuestas y organizar colecciones. Sin código para el ciclo inicial. |
 | **Jira** | El equipo lo usaba. 25 bugs con método HTTP, URL, body, esperado vs. actual. |
 | **Urban Grocers API** | El backend real. Sin mock, sin stub — respuestas reales del servidor. |
 
@@ -173,3 +184,10 @@ Cada sesión se centró en un endpoint, ejecutando casos positivos y negativos. 
 | ID de producto inexistente devuelve 200 OK | Productos fantasma aceptados — integridad del catálogo |
 
 Los 25 bugs documentados en `evidence/bug-reports/Urban_Grocers_API_bugs_jira.doc` con detalles de request/response.
+
+## 📂 Deliverables · Entregables
+
+| File · Archivo | What it contains · Qué contiene |
+|---|---|
+| [`test-cases/Luis_Manco_Sprint4_API_Testing_v3.xlsx`](test-cases/Luis_Manco_Sprint4_API_Testing_v3.xlsx) | 43 test cases with request, expected and actual result · 43 casos con petición, resultado esperado y obtenido |
+| [`evidence/bug-reports/Urban_Grocers_API_bugs_jira.doc`](evidence/bug-reports/Urban_Grocers_API_bugs_jira.doc) | 25 bug reports exported from Jira · 25 reportes de bugs exportados de Jira |
